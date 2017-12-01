@@ -10,3 +10,5 @@ Voorgeschoteld is an application written in Qt to display the current data on on
 * Street webcam (?)
 * More idea's....
 
+
+The application will run on a Raspberry PI 1 connected to a big screen.
