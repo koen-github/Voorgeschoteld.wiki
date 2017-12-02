@@ -9,5 +9,9 @@ The project is build using Qt 5.9.3, they don't offer that but I think there won
 
 Can be download here: http://www.qtrpi.com/download
 
+# Monitor
+
+The monitor connected to the raspberry pi only supports VGA. 
+This will work on the Raspberry PI: https://www.pi-supply.com/product/gert-vga-666-hardware-vga-raspberry-pi/
 
 
