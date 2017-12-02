@@ -8,6 +8,8 @@ Voorgeschoteld is an application written in Qt to display the following data on 
 * Weather information
 * Train times for a specific trainstation
 * Street webcam (?)
+* Traffic information
+* News
 * More idea's....
 
 
