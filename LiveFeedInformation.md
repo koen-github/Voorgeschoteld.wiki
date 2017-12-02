@@ -17,3 +17,7 @@ For syntus information use this as subscription: /SYNTUS/KV6posinfo
 It make use of GZIP compression, so to decode you have to 'unzip' it.
 
 **Note: the live feed information is IP-connected so will only work when signing a contract with NDovloket**
+
+# Qt
+Maybe this will work out for the subscription to NDOvloket:
+https://github.com/jonnydee/nzmqt/
