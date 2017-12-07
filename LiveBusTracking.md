@@ -1,7 +1,7 @@
 # LiveBusTracking
 
 From the API from NDOVloket, it's possible to retrieve the live bus GPS-coordinates. 
-Those coordinate can be obtained using the following link (after signing a contract with NDOvloket)
+Those coordinate can be obtained using the following link 
 
 tcp://pubsub.besteffort.ndovloket.nl:7658
 
