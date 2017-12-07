@@ -13,7 +13,7 @@ Now you will receive all the live bus locations for all Syntus busses.
 
 For example (one part of a random buslocation):
 
-`
+```
  <KV6posinfo>
         <ONROUTE>
             <dataownercode>SYNTUS</dataownercode>
@@ -32,7 +32,7 @@ For example (one part of a random buslocation):
             <rd-y>504943</rd-y>
         </ONROUTE>
     </KV6posinfo>
-`
+```
 
 Coordinates are in RD-coordinates: https://nl.wikipedia.org/wiki/Rijksdriehoeksco%C3%B6rdinaten
 RD-X: 206879
