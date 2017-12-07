@@ -34,7 +34,14 @@ For example (one part of a random buslocation):
     </KV6posinfo>
 ```
 
+# Convert RD-coordinates
+
 Coordinates are in RD-coordinates: https://nl.wikipedia.org/wiki/Rijksdriehoeksco%C3%B6rdinaten
 RD-X: 206879
 RD-Y: 504943
 To convert them into Longitude and Latitude use this tool: https://www.gpscoordinaten.nl/converteer-rd-coordinaten.php
+
+
+To convert them yourself using code use this script:
+
+https://superruub.wordpress.com/2017/03/30/convert-rd-rijksdriehoek-coordinates-to-google-maps-coordinates/
