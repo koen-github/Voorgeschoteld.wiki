@@ -12,5 +12,10 @@ Voorgeschoteld is an application written in Qt to display the following data on 
 * News
 * More idea's....
 
+# Machine learning
+* use google maps api to determine traffic variance
+* bus time is connected to traffic
+* 
+
 
 The application will run on a Raspberry PI 1 connected to a big screen.
